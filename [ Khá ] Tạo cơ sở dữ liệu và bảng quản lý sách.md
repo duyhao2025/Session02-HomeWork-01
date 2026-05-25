@@ -1,4 +1,4 @@
-CREATE DATABASE LibraryDB
+CREATE DATABASE LibraryDB;
 CREATE SCHEMA library;
 CREATE TABLE library.books (
     book_id SERIAL PRIMARY KEY,
